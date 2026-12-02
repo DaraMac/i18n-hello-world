@@ -12,14 +12,20 @@ description = "A Hello World program with internationalisation"
 readme = "README.md"
 requires-python = ">=3.15"
 classifiers = [
-    "Programming Language :: Python :: 3",
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Natural Language :: English",
+    "Natural Language :: Italian"
     "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.15",
 ]
 license = "MIT"
 license-files = ["LICENSE"]
 
 [project.urls]
-"Source" = "https://github.com/DaraMac/i18n-hello-world.git"
+source = "https://github.com/DaraMac/i18n-hello-world.git"
 
 [project.scripts]
 hello = "i18n_hello_world.hello:hello"
