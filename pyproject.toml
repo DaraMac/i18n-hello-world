@@ -23,9 +23,10 @@ classifiers = [
 ]
 license = "MIT"
 license-files = ["LICENSE"]
+keywords = ["i18n", "hello world", "internationalisation"]
 
 [project.urls]
-source = "https://github.com/DaraMac/i18n-hello-world.git"
+Source = "https://github.com/DaraMac/i18n-hello-world.git"
 
 [project.scripts]
 hello = "i18n_hello_world.hello:hello"
