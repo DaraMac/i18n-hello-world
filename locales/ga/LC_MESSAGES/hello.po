@@ -19,4 +19,4 @@ msgstr ""
 
 #: src/i18n_hello_world/hello.py:8
 msgid "Hello World"
-msgstr ""
+msgstr "TODO"
